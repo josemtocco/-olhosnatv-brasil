@@ -1,129 +1,119 @@
 #EXTM3U
-#EXTINF:-1 group-title="TVs Abertas" tvg-name="ISTV" tvg-country="BR" tvg-language="Portuguese",ISTV
-https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
-#EXTINF:-1 group-title="TVs Abertas" tvg-name="TV CRISTAL (Record News TO)" tvg-country="BR" tvg-language="Portuguese",TV CRISTAL (Record News TO)
-https://tv03.zas.media:1936/tvcristalto/tvcristalto/playlist.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="BS-TV ONLINE" tvg-country="BR" tvg-language="Portuguese",BS-TV ONLINE
-https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="ISTV" tvg-country="BR" tvg-language="Portuguese",ISTV
-https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="LUCAS TV" tvg-country="BR" tvg-language="Portuguese",LUCAS TV
-https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="MBC BRASIL TV" tvg-country="BR" tvg-language="Portuguese",MBC BRASIL TV
-https://cdn.mbcbrasil.tv.br/mbc_web/index.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="REDE UTV BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE UTV BRASIL
-https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="TV CHANNEL NETWORK" tvg-country="BR" tvg-language="Portuguese",TV CHANNEL NETWORK
-https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="TV DIFUSÃO" tvg-country="BR" tvg-language="Portuguese",TV DIFUSÃO
-https://tvdsite.redesuatv.com.br/tvdsite/tvdsite.stream/playlist.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="TV LATINASAT" tvg-country="BR" tvg-language="Portuguese",TV LATINASAT
-https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="TV SANTA" tvg-country="BR" tvg-language="Portuguese",TV SANTA
-https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="WEB TV CR" tvg-country="BR" tvg-language="Portuguese",WEB TV CR
-https://stmv1.paineldevideo.com.br/clagpl2/clagpl2/playlist.m3u8
+#EXTINF:-1 group-title="TVs Abertas" tvg-name="REDE BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE BRASIL
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 group-title="TVs Abertas" tvg-name="TV NOVO TEMPO" tvg-country="BR" tvg-language="Portuguese",TV NOVO TEMPO
+https://streamtv.novotempo.com/CDN-TV-PT/smil:tvnovotempo.smil/playlist.m3u8
+#EXTINF:-1 group-title="TVs Abertas" tvg-name="TV ONE (TV Meio Norte PA)" tvg-country="BR" tvg-language="Portuguese",TV ONE (TV Meio Norte PA)
+https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8
+#EXTINF:-1 group-title="Filmes" tvg-name="CARAVANA PLAY" tvg-country="BR" tvg-language="Portuguese",CARAVANA PLAY
+https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
+#EXTINF:-1 group-title="Filmes" tvg-name="REDE BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE BRASIL
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Filmes" tvg-name="REVIVA TV" tvg-country="BR" tvg-language="Portuguese",REVIVA TV
+https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
+#EXTINF:-1 group-title="Filmes" tvg-name="TV ARACATI" tvg-country="BR" tvg-language="Portuguese",TV ARACATI
+https://srt01.logicahost.com.br/kc_tvaracati/index.m3u8
+#EXTINF:-1 group-title="Filmes" tvg-name="TV GOSPEL EXODUS DE SALVADOR" tvg-country="BR" tvg-language="Portuguese",TV GOSPEL EXODUS DE SALVADOR
+https://stmv7.samcast.com.br/tvexodus/tvexodus/playlist.m3u8
+#EXTINF:-1 group-title="Filmes" tvg-name="TV ONE (TV Meio Norte PA)" tvg-country="BR" tvg-language="Portuguese",TV ONE (TV Meio Norte PA)
+https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8
+#EXTINF:-1 group-title="Filmes" tvg-name="TV POTENGI" tvg-country="BR" tvg-language="Portuguese",TV POTENGI
+https://stmv1.samcast.com.br/jeova3318/jeova3318/playlist.m3u8
 #EXTINF:-1 group-title="Filmes" tvg-name="XTREME TV" tvg-country="BR" tvg-language="Portuguese",XTREME TV
 https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="BS-TV ONLINE" tvg-country="BR" tvg-language="Portuguese",BS-TV ONLINE
-https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
+#EXTINF:-1 group-title="Seriados" tvg-name="CARAVANA PLAY" tvg-country="BR" tvg-language="Portuguese",CARAVANA PLAY
+https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
 #EXTINF:-1 group-title="Seriados" tvg-name="GEEKDOT" tvg-country="BR" tvg-language="Portuguese",GEEKDOT
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="ISTV" tvg-country="BR" tvg-language="Portuguese",ISTV
-https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="LUCAS TV" tvg-country="BR" tvg-language="Portuguese",LUCAS TV
-https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="MBC BRASIL TV" tvg-country="BR" tvg-language="Portuguese",MBC BRASIL TV
-https://cdn.mbcbrasil.tv.br/mbc_web/index.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="REDE UTV BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE UTV BRASIL
-https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="TV CHANNEL NETWORK" tvg-country="BR" tvg-language="Portuguese",TV CHANNEL NETWORK
-https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="TV DIFUSÃO" tvg-country="BR" tvg-language="Portuguese",TV DIFUSÃO
-https://tvdsite.redesuatv.com.br/tvdsite/tvdsite.stream/playlist.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="TV LATINASAT" tvg-country="BR" tvg-language="Portuguese",TV LATINASAT
-https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="TV POMPEIA" tvg-country="BR" tvg-language="Portuguese",TV POMPEIA
-https://stmv1.srvif.com/ferrera/ferrera/playlist.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="TV SANTA" tvg-country="BR" tvg-language="Portuguese",TV SANTA
-https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="WEB TV CR" tvg-country="BR" tvg-language="Portuguese",WEB TV CR
-https://stmv1.paineldevideo.com.br/clagpl2/clagpl2/playlist.m3u8
+#EXTINF:-1 group-title="Seriados" tvg-name="LOADING TV" tvg-country="BR" tvg-language="Portuguese",LOADING TV
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+#EXTINF:-1 group-title="Seriados" tvg-name="REDE BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE BRASIL
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Seriados" tvg-name="REVIVA TV" tvg-country="BR" tvg-language="Portuguese",REVIVA TV
+https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
+#EXTINF:-1 group-title="Seriados" tvg-name="TV ARACATI" tvg-country="BR" tvg-language="Portuguese",TV ARACATI
+https://srt01.logicahost.com.br/kc_tvaracati/index.m3u8
+#EXTINF:-1 group-title="Seriados" tvg-name="TV ONE (TV Meio Norte PA)" tvg-country="BR" tvg-language="Portuguese",TV ONE (TV Meio Norte PA)
+https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8
+#EXTINF:-1 group-title="Seriados" tvg-name="TV POTENGI" tvg-country="BR" tvg-language="Portuguese",TV POTENGI
+https://stmv1.samcast.com.br/jeova3318/jeova3318/playlist.m3u8
 #EXTINF:-1 group-title="Seriados" tvg-name="XTREME TV" tvg-country="BR" tvg-language="Portuguese",XTREME TV
 https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="BS-TV ONLINE" tvg-country="BR" tvg-language="Portuguese",BS-TV ONLINE
-https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="ISTV" tvg-country="BR" tvg-language="Portuguese",ISTV
-https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="LUCAS TV" tvg-country="BR" tvg-language="Portuguese",LUCAS TV
-https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="NOW 70S" tvg-country="BR" tvg-language="Portuguese",NOW 70S
-https://lightning-now70s-samsungnz.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="REDE UTV BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE UTV BRASIL
-https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
+#EXTINF:-1 group-title="Clássicos" tvg-name="ANIME TV 2" tvg-country="BR" tvg-language="Portuguese",ANIME TV 2
+https://stv2.ipstm.net:3326/stream/play.m3u8?_=1789779684781
+#EXTINF:-1 group-title="Clássicos" tvg-name="CARAVANA PLAY" tvg-country="BR" tvg-language="Portuguese",CARAVANA PLAY
+https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
+#EXTINF:-1 group-title="Clássicos" tvg-name="REDE BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE BRASIL
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Clássicos" tvg-name="RETRÔ CARTOON" tvg-country="BR" tvg-language="Portuguese",RETRÔ CARTOON
 https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="TV CHANNEL NETWORK" tvg-country="BR" tvg-language="Portuguese",TV CHANNEL NETWORK
-https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="TV DIFUSÃO" tvg-country="BR" tvg-language="Portuguese",TV DIFUSÃO
-https://tvdsite.redesuatv.com.br/tvdsite/tvdsite.stream/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="TV LATINASAT" tvg-country="BR" tvg-language="Portuguese",TV LATINASAT
-https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="TV POMPEIA" tvg-country="BR" tvg-language="Portuguese",TV POMPEIA
-https://stmv1.srvif.com/ferrera/ferrera/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="TV SANTA" tvg-country="BR" tvg-language="Portuguese",TV SANTA
-https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="WEB TV CR" tvg-country="BR" tvg-language="Portuguese",WEB TV CR
-https://stmv1.paineldevideo.com.br/clagpl2/clagpl2/playlist.m3u8
+#EXTINF:-1 group-title="Clássicos" tvg-name="REVIVA TV" tvg-country="BR" tvg-language="Portuguese",REVIVA TV
+https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
+#EXTINF:-1 group-title="Clássicos" tvg-name="TV ARACATI" tvg-country="BR" tvg-language="Portuguese",TV ARACATI
+https://srt01.logicahost.com.br/kc_tvaracati/index.m3u8
+#EXTINF:-1 group-title="Clássicos" tvg-name="TV POTENGI" tvg-country="BR" tvg-language="Portuguese",TV POTENGI
+https://stmv1.samcast.com.br/jeova3318/jeova3318/playlist.m3u8
 #EXTINF:-1 group-title="Clássicos" tvg-name="XTREME TV" tvg-country="BR" tvg-language="Portuguese",XTREME TV
 https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
-#EXTINF:-1 group-title="Desenhos" tvg-name="LUCAS TV" tvg-country="BR" tvg-language="Portuguese",LUCAS TV
-https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
+#EXTINF:-1 group-title="Desenhos" tvg-name="ANIME TV 2" tvg-country="BR" tvg-language="Portuguese",ANIME TV 2
+https://stv2.ipstm.net:3326/stream/play.m3u8?_=1789779684781
+#EXTINF:-1 group-title="Desenhos" tvg-name="GOSPEL CARTOON" tvg-country="BR" tvg-language="Portuguese",GOSPEL CARTOON
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 group-title="Desenhos" tvg-name="KANUCA TV BRASIL" tvg-country="BR" tvg-language="Portuguese",KANUCA TV BRASIL
+https://video08.logicahost.com.br/kanucatv/kanucatv/playlist.m3u8
+#EXTINF:-1 group-title="Desenhos" tvg-name="LOADING TV" tvg-country="BR" tvg-language="Portuguese",LOADING TV
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+#EXTINF:-1 group-title="Desenhos" tvg-name="MR BEAN 2" tvg-country="BR" tvg-language="Portuguese",MR BEAN 2
+https://amg00627-banijay-amg00627c35-plex-us-4257.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanbr-plexus/playlist.m3u8
 #EXTINF:-1 group-title="Desenhos" tvg-name="RETRÔ CARTOON" tvg-country="BR" tvg-language="Portuguese",RETRÔ CARTOON
 https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8
-#EXTINF:-1 group-title="Desenhos" tvg-name="TV POMPEIA" tvg-country="BR" tvg-language="Portuguese",TV POMPEIA
-https://stmv1.srvif.com/ferrera/ferrera/playlist.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="ISTV" tvg-country="BR" tvg-language="Portuguese",ISTV
-https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="LUCAS TV" tvg-country="BR" tvg-language="Portuguese",LUCAS TV
-https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="MBC BRASIL TV" tvg-country="BR" tvg-language="Portuguese",MBC BRASIL TV
-https://cdn.mbcbrasil.tv.br/mbc_web/index.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="REDE UTV BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE UTV BRASIL
-https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="TV DIFUSÃO" tvg-country="BR" tvg-language="Portuguese",TV DIFUSÃO
-https://tvdsite.redesuatv.com.br/tvdsite/tvdsite.stream/playlist.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="TV LATINASAT" tvg-country="BR" tvg-language="Portuguese",TV LATINASAT
-https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="TV POMPEIA" tvg-country="BR" tvg-language="Portuguese",TV POMPEIA
-https://stmv1.srvif.com/ferrera/ferrera/playlist.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="TV SANTA" tvg-country="BR" tvg-language="Portuguese",TV SANTA
-https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8
-#EXTINF:-1 group-title="Notícias" tvg-name="TV CRISTAL (Record News TO)" tvg-country="BR" tvg-language="Portuguese",TV CRISTAL (Record News TO)
-https://tv03.zas.media:1936/tvcristalto/tvcristalto/playlist.m3u8
+#EXTINF:-1 group-title="Desenhos" tvg-name="TV POTENGI" tvg-country="BR" tvg-language="Portuguese",TV POTENGI
+https://stmv1.samcast.com.br/jeova3318/jeova3318/playlist.m3u8
+#EXTINF:-1 group-title="Desenhos" tvg-name="WORDING TV" tvg-country="BR" tvg-language="Portuguese",WORDING TV
+https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="REDE BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE BRASIL
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="REVIVA TV" tvg-country="BR" tvg-language="Portuguese",REVIVA TV
+https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="TV ARACATI" tvg-country="BR" tvg-language="Portuguese",TV ARACATI
+https://srt01.logicahost.com.br/kc_tvaracati/index.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="TV COOP SC" tvg-country="BR" tvg-language="Portuguese",TV COOP SC
+https://stream01f.netpointcdn.com.br/tvcoopsc/aovivo/playlist.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="TV ONE (TV Meio Norte PA)" tvg-country="BR" tvg-language="Portuguese",TV ONE (TV Meio Norte PA)
+https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="WORDING TV" tvg-country="BR" tvg-language="Portuguese",WORDING TV
+https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8
 #EXTINF:-1 group-title="Animes" tvg-name="GEEKDOT" tvg-country="BR" tvg-language="Portuguese",GEEKDOT
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
-#EXTINF:-1 group-title="Animes" tvg-name="WEB TV CR" tvg-country="BR" tvg-language="Portuguese",WEB TV CR
-https://stmv1.paineldevideo.com.br/clagpl2/clagpl2/playlist.m3u8
-#EXTINF:-1 group-title="Músicas" tvg-name="MAIS TV BRASIL" tvg-country="BR" tvg-language="Portuguese",MAIS TV BRASIL
-https://v2.cloudecast.com/maistv/index.m3u8
-#EXTINF:-1 group-title="Músicas" tvg-name="MUZANGALA TV" tvg-country="BR" tvg-language="Portuguese",MUZANGALA TV
-https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
-#EXTINF:-1 group-title="Músicas" tvg-name="NOW 70S" tvg-country="BR" tvg-language="Portuguese",NOW 70S
-https://lightning-now70s-samsungnz.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 group-title="Músicas" tvg-name="TV LITORAL LESTE" tvg-country="BR" tvg-language="Portuguese",TV LITORAL LESTE
-https://stmv1.voxtvhd.com.br/tvaracati/tvaracati/playlist.m3u8
-#EXTINF:-1 group-title="Videoclipes Musical" tvg-name="MAIS TV BRASIL" tvg-country="BR" tvg-language="Portuguese",MAIS TV BRASIL
-https://v2.cloudecast.com/maistv/index.m3u8
-#EXTINF:-1 group-title="Videoclipes Musical" tvg-name="MUZANGALA TV" tvg-country="BR" tvg-language="Portuguese",MUZANGALA TV
-https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
-#EXTINF:-1 group-title="Videoclipes Musical" tvg-name="NOW 70S" tvg-country="BR" tvg-language="Portuguese",NOW 70S
-https://lightning-now70s-samsungnz.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 group-title="Videoclipes Musical" tvg-name="TV LITORAL LESTE" tvg-country="BR" tvg-language="Portuguese",TV LITORAL LESTE
-https://stmv1.voxtvhd.com.br/tvaracati/tvaracati/playlist.m3u8
-#EXTINF:-1 group-title="Pegadinhas" tvg-name="JUST FOR LAUGHS GAGS" tvg-country="BR" tvg-language="Portuguese",JUST FOR LAUGHS GAGS
-https://distributionsjustepourrire-justforlaughsgags-1-br.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Automóveis" tvg-name="GARAGE TV" tvg-country="BR" tvg-language="Portuguese",GARAGE TV
-https://stream1.sersat.com/hls/garagetv.m3u8
-#EXTINF:-1 group-title="Automóveis" tvg-name="MOTORVISION TV" tvg-country="BR" tvg-language="Portuguese",MOTORVISION TV
-https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
+#EXTINF:-1 group-title="Animes" tvg-name="LOADING TV" tvg-country="BR" tvg-language="Portuguese",LOADING TV
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+#EXTINF:-1 group-title="Animes" tvg-name="OTAKU SIGN TV" tvg-country="BR" tvg-language="Portuguese",OTAKU SIGN TV
+https://stmv1.srvif.com/anime/anime/playlist.m3u8
+#EXTINF:-1 group-title="Animes" tvg-name="WORDING TV" tvg-country="BR" tvg-language="Portuguese",WORDING TV
+https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8
+#EXTINF:-1 group-title="Esportes" tvg-name="RACER BRASIL" tvg-country="BR" tvg-language="Portuguese",RACER BRASIL
+https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="AUGE TV GOSPEL" tvg-country="BR" tvg-language="Portuguese",AUGE TV GOSPEL
+https://video01.logicahost.com.br/augegospel/augegospel/playlist.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="GOSPEL CARTOON" tvg-country="BR" tvg-language="Portuguese",GOSPEL CARTOON
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="IURDTV" tvg-country="BR" tvg-language="Portuguese",IURDTV
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/fdc85437d7631afb59fe3767dcc464dd/index.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="SEMEAR TV" tvg-country="BR" tvg-language="Portuguese",SEMEAR TV
+https://5c483b9d1019c.streamlock.net/semeartv/semeartv/playlist.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="TV AMOR E GRAÇA" tvg-country="BR" tvg-language="Portuguese",TV AMOR E GRAÇA
+https://tv01.zas.media:1936/rtntv/rtntv/playlist.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="TV GOSPEL EXODUS DE SALVADOR" tvg-country="BR" tvg-language="Portuguese",TV GOSPEL EXODUS DE SALVADOR
+https://stmv7.samcast.com.br/tvexodus/tvexodus/playlist.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="TV NOVO TEMPO" tvg-country="BR" tvg-language="Portuguese",TV NOVO TEMPO
+https://streamtv.novotempo.com/CDN-TV-PT/smil:tvnovotempo.smil/playlist.m3u8
+#EXTINF:-1 group-title="Kids" tvg-name="KANUCA TV BRASIL" tvg-country="BR" tvg-language="Portuguese",KANUCA TV BRASIL
+https://video08.logicahost.com.br/kanucatv/kanucatv/playlist.m3u8
+#EXTINF:-1 group-title="Filmes Gospel" tvg-name="TV GOSPEL EXODUS DE SALVADOR" tvg-country="BR" tvg-language="Portuguese",TV GOSPEL EXODUS DE SALVADOR
+https://stmv7.samcast.com.br/tvexodus/tvexodus/playlist.m3u8
+#EXTINF:-1 group-title="Automóveis" tvg-name="RACER BRASIL" tvg-country="BR" tvg-language="Portuguese",RACER BRASIL
+https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Sem categoria" tvg-name="CANAL AGROPLUS" tvg-country="BR" tvg-language="Portuguese",CANAL AGROPLUS
+https://origin2.epgbr.com.br/live/agroplus/index.m3u8
+#EXTINF:-1 group-title="Sem categoria" tvg-name="CANAL SOLO FÉRTIL" tvg-country="BR" tvg-language="Portuguese",CANAL SOLO FÉRTIL
+https://stream.canalsolofertil.com.br/live/canalsolofertil/index.m3u8
