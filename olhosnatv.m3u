@@ -67,8 +67,6 @@ https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 group-title="TVs Abertas" tvg-name="TV BRASIL CENTRAL (TV Cultura GO)" tvg-country="BR" tvg-language="Portuguese",TV BRASIL CENTRAL (TV Cultura GO)
 https://tbc.zoeweb.tv/tbc/tbc/playlist.m3u8
-#EXTINF:-1 group-title="TVs Abertas" tvg-name="TV BRASIL OESTE (Rede Brasil MT)" tvg-country="BR" tvg-language="Portuguese",TV BRASIL OESTE (Rede Brasil MT)
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/chunklist_w635203776.m3u8
 #EXTINF:-1 group-title="TVs Abertas" tvg-name="TV BRUSQUE (TV Meio Norte SC)" tvg-country="BR" tvg-language="Portuguese",TV BRUSQUE (TV Meio Norte SC)
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/rodrigotvbrusque.com.br/playlist.m3u8
 #EXTINF:-1 group-title="TVs Abertas" tvg-name="TV CANDIDÉS (TV Cultura MG)" tvg-country="BR" tvg-language="Portuguese",TV CANDIDÉS (TV Cultura MG)
@@ -95,8 +93,6 @@ https://video05.logicahost.com.br/tvmais01/tvmais01/playlist.m3u8
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 #EXTINF:-1 group-title="TVs Abertas" tvg-name="TV MEIO NORTE" tvg-country="BR" tvg-language="Portuguese",TV MEIO NORTE
 https://isaocorp.cloudecast.com/redemeio/index.m3u8
-#EXTINF:-1 group-title="TVs Abertas" tvg-name="TV METRÓPOLE FORTALEZA" tvg-country="BR" tvg-language="Portuguese",TV METRÓPOLE FORTALEZA
-https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 #EXTINF:-1 group-title="TVs Abertas" tvg-name="TV NBT (Rede NGT PA)" tvg-country="BR" tvg-language="Portuguese",TV NBT (Rede NGT PA)
 https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8
 #EXTINF:-1 group-title="TVs Abertas" tvg-name="TV NOVA NORDESTE" tvg-country="BR" tvg-language="Portuguese",TV NOVA NORDESTE
@@ -169,6 +165,8 @@ https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 group-title="Filmes" tvg-name="REDE QDM" tvg-country="BR" tvg-language="Portuguese",REDE QDM
 https://stmv1.transmissaodigital.com/redeqdm/redeqdm/playlist.m3u8
+#EXTINF:-1 group-title="Filmes" tvg-name="REDE TV MAIS" tvg-country="BR" tvg-language="Portuguese",REDE TV MAIS
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 group-title="Filmes" tvg-name="REDE UTV BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE UTV BRASIL
 https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
 #EXTINF:-1 group-title="Filmes" tvg-name="REDE WEB TV" tvg-country="BR" tvg-language="Portuguese",REDE WEB TV
@@ -193,8 +191,6 @@ https://stmv1.srvif.com/seventv/seventv/playlist.m3u8
 https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 #EXTINF:-1 group-title="Filmes" tvg-name="TV ARACATI" tvg-country="BR" tvg-language="Portuguese",TV ARACATI
 https://srt01.logicahost.com.br/kc_tvaracati/index.m3u8
-#EXTINF:-1 group-title="Filmes" tvg-name="TV BRASIL OESTE (Rede Brasil MT)" tvg-country="BR" tvg-language="Portuguese",TV BRASIL OESTE (Rede Brasil MT)
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/chunklist_w635203776.m3u8
 #EXTINF:-1 group-title="Filmes" tvg-name="TV CARIOCA INTERNACIONAL" tvg-country="BR" tvg-language="Portuguese",TV CARIOCA INTERNACIONAL
 https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/playlist.m3u8
 #EXTINF:-1 group-title="Filmes" tvg-name="TV CIDADE NOVA" tvg-country="BR" tvg-language="Portuguese",TV CIDADE NOVA
@@ -271,8 +267,6 @@ https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
 https://stmv1.srvif.com/seventv/seventv/playlist.m3u8
 #EXTINF:-1 group-title="Seriados" tvg-name="TV ARACATI" tvg-country="BR" tvg-language="Portuguese",TV ARACATI
 https://srt01.logicahost.com.br/kc_tvaracati/index.m3u8
-#EXTINF:-1 group-title="Seriados" tvg-name="TV BRASIL OESTE (Rede Brasil MT)" tvg-country="BR" tvg-language="Portuguese",TV BRASIL OESTE (Rede Brasil MT)
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/chunklist_w635203776.m3u8
 #EXTINF:-1 group-title="Seriados" tvg-name="TV CLUBE SJN" tvg-country="BR" tvg-language="Portuguese",TV CLUBE SJN
 https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 #EXTINF:-1 group-title="Seriados" tvg-name="TV GOITACÁ" tvg-country="BR" tvg-language="Portuguese",TV GOITACÁ
@@ -313,6 +307,8 @@ https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 group-title="Clássicos" tvg-name="REDE QDM" tvg-country="BR" tvg-language="Portuguese",REDE QDM
 https://stmv1.transmissaodigital.com/redeqdm/redeqdm/playlist.m3u8
+#EXTINF:-1 group-title="Clássicos" tvg-name="REDE TV MAIS" tvg-country="BR" tvg-language="Portuguese",REDE TV MAIS
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 group-title="Clássicos" tvg-name="REDE UTV BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE UTV BRASIL
 https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8
 #EXTINF:-1 group-title="Clássicos" tvg-name="RETRÔ CARTOON" tvg-country="BR" tvg-language="Portuguese",RETRÔ CARTOON
@@ -323,8 +319,6 @@ https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
 https://stmv1.srvif.com/seventv/seventv/playlist.m3u8
 #EXTINF:-1 group-title="Clássicos" tvg-name="TV ARACATI" tvg-country="BR" tvg-language="Portuguese",TV ARACATI
 https://srt01.logicahost.com.br/kc_tvaracati/index.m3u8
-#EXTINF:-1 group-title="Clássicos" tvg-name="TV BRASIL OESTE (Rede Brasil MT)" tvg-country="BR" tvg-language="Portuguese",TV BRASIL OESTE (Rede Brasil MT)
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/chunklist_w635203776.m3u8
 #EXTINF:-1 group-title="Clássicos" tvg-name="TV CARIOCA INTERNACIONAL" tvg-country="BR" tvg-language="Portuguese",TV CARIOCA INTERNACIONAL
 https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/playlist.m3u8
 #EXTINF:-1 group-title="Clássicos" tvg-name="TV CLUBE SJN" tvg-country="BR" tvg-language="Portuguese",TV CLUBE SJN
@@ -405,6 +399,8 @@ https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="C4 TV WEB" tvg-country="BR" tvg-language="Portuguese",C4 TV WEB
 https://5a57bda70564a.streamlock.net/c4tvweb/c4tvweb.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="CANAL 25 JUNDIAÍ" tvg-country="BR" tvg-language="Portuguese",CANAL 25 JUNDIAÍ
+https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="CANAL BSTV" tvg-country="BR" tvg-language="Portuguese",CANAL BSTV
 https://br5093.streamingdevideo.com.br/bstv/bstv/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="CANAL NOTÍCIAS ARAGUAIA" tvg-country="BR" tvg-language="Portuguese",CANAL NOTÍCIAS ARAGUAIA
@@ -505,8 +501,6 @@ https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
 https://tv02.zas.media:1936/rbatv/rbatv/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="RBATV (Band PA)" tvg-country="BR" tvg-language="Portuguese",RBATV (Band PA)
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="RCTV BRASIL" tvg-country="BR" tvg-language="Portuguese",RCTV BRASIL
-https://cdn.mbcbrasil.tv.br/rctv_web/index.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="REDE BLITZ" tvg-country="BR" tvg-language="Portuguese",REDE BLITZ
 https://video01.logicahost.com.br/redeblitz/redeblitz/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="REDE CAXIAS TV" tvg-country="BR" tvg-language="Portuguese",REDE CAXIAS TV
@@ -523,6 +517,8 @@ https://stmv1.transmissaodigital.com/redeqdm/redeqdm/playlist.m3u8
 https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="REDE SPTV" tvg-country="BR" tvg-language="Portuguese",REDE SPTV
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="REDE TV MAIS" tvg-country="BR" tvg-language="Portuguese",REDE TV MAIS
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="REDE TV! TOCANTINS" tvg-country="BR" tvg-language="Portuguese",REDE TV! TOCANTINS
 https://5ad482a77183d.streamlock.net/administrativoredetvto.com.br/administrativoredetvto.com.br/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="REDE UTV BRASIL" tvg-country="BR" tvg-language="Portuguese",REDE UTV BRASIL
@@ -595,10 +591,6 @@ https://video04.logicahost.com.br/tvbeltrao/tvbeltrao/playlist.m3u8
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV BRASIL INTERNACIONAL" tvg-country="BR" tvg-language="Portuguese",TV BRASIL INTERNACIONAL
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="TV BRASIL OESTE (Rede Brasil MT)" tvg-country="BR" tvg-language="Portuguese",TV BRASIL OESTE (Rede Brasil MT)
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/chunklist_w635203776.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="TV BRICS" tvg-country="BR" tvg-language="Portuguese",TV BRICS
-https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV BRUSQUE (TV Meio Norte SC)" tvg-country="BR" tvg-language="Portuguese",TV BRUSQUE (TV Meio Norte SC)
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/rodrigotvbrusque.com.br/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV CACIQUE" tvg-country="BR" tvg-language="Portuguese",TV CACIQUE
@@ -635,6 +627,8 @@ https://video09.logicahost.com.br/tvclicbrasil/tvclicbrasil/playlist.m3u8
 https://5cf4a2c2512a2.streamlock.net/tvcnbamerican/tvcnbamerican/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV CNB ORLANDO" tvg-country="BR" tvg-language="Portuguese",TV CNB ORLANDO
 https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/playlist.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="TV COM MACEIÓ" tvg-country="BR" tvg-language="Portuguese",TV COM MACEIÓ
+https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV COM SANTOS" tvg-country="BR" tvg-language="Portuguese",TV COM SANTOS
 https://video01.logicahost.com.br/tvcomsantos/tvcomsantos/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV COOP SC" tvg-country="BR" tvg-language="Portuguese",TV COOP SC
@@ -701,6 +695,8 @@ https://stmv1.srvif.com/washington/washington/playlist.m3u8
 https://video01.logicahost.com.br/lithoralnews/lithoralnews/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV LITORAL RS" tvg-country="BR" tvg-language="Portuguese",TV LITORAL RS
 https://srv2.tvmais.net.br/hls/tvlitoral/index.m3u8
+#EXTINF:-1 group-title="Variedades" tvg-name="TV LUZILÂNDIA" tvg-country="BR" tvg-language="Portuguese",TV LUZILÂNDIA
+https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV MACEIÓ AGORA" tvg-country="BR" tvg-language="Portuguese",TV MACEIÓ AGORA
 https://srv5.zcast.com.br/paulo4100/paulo4100/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV MAIS BRASIL" tvg-country="BR" tvg-language="Portuguese",TV MAIS BRASIL
@@ -719,8 +715,6 @@ https://video09.logicahost.com.br/tvmax/tvmax/playlist.m3u8
 https://video01.brascast.com/sergio7305/sergio7305/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV MEIO NORTE" tvg-country="BR" tvg-language="Portuguese",TV MEIO NORTE
 https://isaocorp.cloudecast.com/redemeio/index.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="TV METRÓPOLE FORTALEZA" tvg-country="BR" tvg-language="Portuguese",TV METRÓPOLE FORTALEZA
-https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV MINUTO NORDESTE" tvg-country="BR" tvg-language="Portuguese",TV MINUTO NORDESTE
 https://stmv7.samcast.com.br/genival6279/genival6279/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="TV MON HD" tvg-country="BR" tvg-language="Portuguese",TV MON HD
@@ -847,8 +841,6 @@ https://video01.logicahost.com.br/viamorena01/viamorena01/playlist.m3u8
 https://video01.brascast.com/cypriano46326/cypriano46326/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="VIVAX TV" tvg-country="BR" tvg-language="Portuguese",VIVAX TV
 https://video11.logicahost.com.br/redevivaxtv/redevivaxtv/playlist.m3u8
-#EXTINF:-1 group-title="Variedades" tvg-name="VRT CHANNEL" tvg-country="BR" tvg-language="Portuguese",VRT CHANNEL
-https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="VV8 TV" tvg-country="BR" tvg-language="Portuguese",VV8 TV
 https://video01.brascast.com/seap8272/seap8272/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-name="W1 WEB TV" tvg-country="BR" tvg-language="Portuguese",W1 WEB TV
@@ -969,6 +961,8 @@ https://stmv1.voxtvhd.com.br/tvaracati/tvaracati/playlist.m3u8
 https://stmv2.voxtvhd.com.br/franciscocarlos3733/franciscocarlos3733/playlist.m3u8
 #EXTINF:-1 group-title="Músicas" tvg-name="TV POP BRASIL" tvg-country="BR" tvg-language="Portuguese",TV POP BRASIL
 https://video05.logicahost.com.br/tvpopbrasil/tvpopbrasil/playlist.m3u8
+#EXTINF:-1 group-title="Músicas" tvg-name="TV PORTAL ATIVO" tvg-country="BR" tvg-language="Portuguese",TV PORTAL ATIVO
+https://flussonic-tv.jupiter.com.br/portalativo/index.m3u8
 #EXTINF:-1 group-title="Músicas" tvg-name="TV RÁDIO LITORAL" tvg-country="BR" tvg-language="Portuguese",TV RÁDIO LITORAL
 https://video08.logicahost.com.br/tvradiolitoral/tvradiolitoral/playlist.m3u8
 #EXTINF:-1 group-title="Músicas" tvg-name="TV TRANSJOVEM" tvg-country="BR" tvg-language="Portuguese",TV TRANSJOVEM
@@ -985,6 +979,8 @@ https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
 https://stmv1.srvsite.com/onda/onda/playlist.m3u8
 #EXTINF:-1 group-title="Músicas" tvg-name="ÓCKO GOLD TV" tvg-country="BR" tvg-language="Portuguese",ÓCKO GOLD TV
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/manifest.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="ADB TV" tvg-country="BR" tvg-language="Portuguese",ADB TV
+https://live.wayone.cloud/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 group-title="Evangélicos" tvg-name="FONTE TV" tvg-country="BR" tvg-language="Portuguese",FONTE TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/playlist.m3u8
 #EXTINF:-1 group-title="Evangélicos" tvg-name="GOSPEL CARTOON" tvg-country="BR" tvg-language="Portuguese",GOSPEL CARTOON
@@ -1073,6 +1069,8 @@ https://644398c.ha.azioncdn.net/primary/tvtemplo_480p.sdp/playlist.m3u8
 https://streamer.terceiroanjo.com/salive/GMI3anjom/playlist.m3u8
 #EXTINF:-1 group-title="Evangélicos" tvg-name="TV UNIVERSAL" tvg-country="BR" tvg-language="Portuguese",TV UNIVERSAL
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Evangélicos" tvg-name="WAY TV" tvg-country="BR" tvg-language="Portuguese",WAY TV
+https://live.wayone.cloud/waytv/waytv1/playlist.m3u8
 #EXTINF:-1 group-title="Documentários" tvg-name="RT DOCUMENTARY" tvg-country="BR" tvg-language="Portuguese",RT DOCUMENTARY
 https://rt-rtd.rttv.com/live/rtdoc/playlist_1600Kb.m3u8
 #EXTINF:-1 group-title="Documentários" tvg-name="TVÍDEONEWS" tvg-country="BR" tvg-language="Portuguese",TVÍDEONEWS
@@ -1137,6 +1135,8 @@ https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
 https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
 #EXTINF:-1 group-title="Videoclipes Musical" tvg-name="TV LITORAL LESTE" tvg-country="BR" tvg-language="Portuguese",TV LITORAL LESTE
 https://stmv1.voxtvhd.com.br/tvaracati/tvaracati/playlist.m3u8
+#EXTINF:-1 group-title="Videoclipes Musical" tvg-name="TV PORTAL ATIVO" tvg-country="BR" tvg-language="Portuguese",TV PORTAL ATIVO
+https://flussonic-tv.jupiter.com.br/portalativo/index.m3u8
 #EXTINF:-1 group-title="Videoclipes Musical" tvg-name="VCLASSIC TV" tvg-country="BR" tvg-language="Portuguese",VCLASSIC TV
 https://5eaccbab48461.streamlock.net:1936/8264/8264/playlist.m3u8
 #EXTINF:-1 group-title="Videoclipes Musical" tvg-name="VCLASSIC TV TROPICAL" tvg-country="BR" tvg-language="Portuguese",VCLASSIC TV TROPICAL
